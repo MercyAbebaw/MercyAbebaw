@@ -7,6 +7,7 @@ I'm a data analytics professional with experience in humanitarian data managemen
 I enjoy transforming complex datasets into meaningful insights that support informed decision-making and operational improvements.
 
 🛠️ Technical Skills
+
 🗄️ SQL | SAP HANA
 🐍 Python | Currently Developing Skills
 📊 Tableau | Data Visualization
@@ -28,6 +29,7 @@ Data Cleaning and Validation
 Python Data Analytics
 
 🎯 Professional Interests
+
 Data Analytics
 Business Intelligence
 Data Science
